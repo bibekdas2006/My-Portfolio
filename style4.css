@@ -417,11 +417,11 @@ nav {
         flex-wrap: wrap;
         justify-content: center;
         align-items: center;
-        gap: 15px;
+        gap: 25px;
     }
 
     .social-links a {
-        margin: 5 px;
+        margin: 10 px;
         display: inline-block;
     }
 
