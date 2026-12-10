@@ -343,6 +343,14 @@ body {
     background: #9333ea;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+[id] {
+    scroll-margin-top: 15px;
+}
+
 /* ===== MOBILE RESPONSIVE ===== */
 
 @media screen and (max-width: 768px) {
