@@ -34,6 +34,7 @@ Some of my projects include:
 - To-Do List
 - Wanderly – Travel Website
 - BiteBox – Food Ordering Website
+- Photography-Portfolio
 
 ## 🎓 Education
 
