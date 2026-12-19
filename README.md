@@ -35,6 +35,8 @@ Some of my projects include:
 - Wanderly – Travel Website
 - BiteBox – Food Ordering Website
 - Photography-Portfolio
+- StayEase-Hotel Booking Website
+- OtakuHub-Anime discovery and streaming platform.
 
 ## 🎓 Education
 
